@@ -6,7 +6,7 @@
 ### Please see  the README.md file which acts as a compendium of a typical README file, Wiki, Tutorial and Technical Documentation. ### 
 
 
-<img title="Mountain Goat Calf" src="calf_goat.jpg" alt="loading-ag-2696" style="zoom:200%;">
+!("calf_goat.jpg")
 
 *Adult Mountain Goat with recently born Calf (walking within minutes
 of birth, and by one week can climb most places its mother can)*
